@@ -13,8 +13,8 @@
     "time": 4584,
     "timeDay": 2141,
     "timeWeek": 2446,
-    "timeMonth": 2741,
-    "timeYear": 5327,
+    "timeMonth": 2742,
+    "timeYear": 5334,
     "dailyMinutesDown": {
       "2026-01-07": 39,
       "2026-01-08": 400,
@@ -113,7 +113,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/widget.arcaptcha.co.ico",
     "slug": "ar-captcha-widget",
     "status": "up",
-    "uptime": "97.10%",
+    "uptime": "97.11%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -121,8 +121,8 @@
     "time": 2166,
     "timeDay": 1469,
     "timeWeek": 1272,
-    "timeMonth": 1146,
-    "timeYear": 2957,
+    "timeMonth": 1140,
+    "timeYear": 2963,
     "dailyMinutesDown": {
       "2026-01-08": 400,
       "2026-01-23": 715,
@@ -203,8 +203,8 @@
     "time": 3415,
     "timeDay": 1028,
     "timeWeek": 1090,
-    "timeMonth": 1052,
-    "timeYear": 4168,
+    "timeMonth": 1049,
+    "timeYear": 4175,
     "dailyMinutesDown": {
       "2026-01-05": 40,
       "2026-01-07": 38,
@@ -311,17 +311,17 @@
     "url": "https://rcaptcha.ir/arcaptcha/api/heartbeat",
     "icon": "https://icons.duckduckgo.com/ip3/rcaptcha.ir.ico",
     "slug": "r-captcha-api",
-    "status": "up",
-    "uptime": "88.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "88.10%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "70.90%",
-    "time": 5131,
-    "timeDay": 684,
-    "timeWeek": 695,
-    "timeMonth": 774,
-    "timeYear": 6283,
+    "time": 5170,
+    "timeDay": 10188,
+    "timeWeek": 3069,
+    "timeMonth": 1359,
+    "timeYear": 6333,
     "dailyMinutesDown": {
       "2026-01-05": 39,
       "2026-01-24": 1404,
@@ -435,7 +435,8 @@
       "2026-03-01": 1440,
       "2026-02-28": 959,
       "2026-06-04": 228,
-      "2026-06-29": 165
+      "2026-06-29": 165,
+      "2027-01-02": 1
     }
   },
   {
@@ -444,7 +445,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/de-api.arcaptcha.co.ico",
     "slug": "ar-captcha-de-api",
     "status": "down",
-    "uptime": "53.23%",
+    "uptime": "53.19%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -453,9 +454,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 7830,
+    "timeYear": 7879,
     "dailyMinutesDown": {
-      "2027-01-01": 324,
+      "2027-01-02": 19,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -818,8 +820,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -836,8 +837,8 @@
     "time": 3383,
     "timeDay": 1832,
     "timeWeek": 1573,
-    "timeMonth": 1487,
-    "timeYear": 4051,
+    "timeMonth": 1478,
+    "timeYear": 4060,
     "dailyMinutesDown": {
       "2026-01-07": 27,
       "2026-01-08": 396,
